@@ -1,0 +1,139 @@
+@media(max-width:767.98px){
+/*	.we-offer-grid-wrap {
+		margin-bottom: 30px;
+	}*/
+	.prama-life-sec .ellipse-orange{
+		display:none;
+	}
+	.work-together-bottom .ellipse-orange, .work-together-bottom .ellipse-green{
+		display:none;
+	}
+	.work-together-bottom{
+		height: 150px!important;
+	}
+	.home-who-we-are-section .ellipse-orange {
+    position: absolute;
+    top: -112px;
+    left: -110px;
+    width: 190px;
+}
+.home-who-we-are-section .ellipse-green {
+    position: absolute;
+    top: 165px;
+    right: -150px;
+    width: 190px;
+}
+	.single-slider .content {
+		position: absolute;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		text-align: center;
+		top: 39%;
+		width: 100%;
+		padding: 0px 15px;
+	}
+	.single-slider .content .line-1 {
+		color: #fff;
+		margin-bottom: 10px;
+		font-family: 'Lora', serif;
+		font-weight: bold;
+		font-style: italic;
+		font-size: 12px;
+	}
+	.single-slider .content .line-2 {
+    color: #fff;
+    margin-bottom: 15px;
+    letter-spacing: 10px;
+    text-transform: uppercase;
+    font-family: 'Noto Sans', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+}
+.single-slider .content .line-3 span {
+    padding: 5px 10px;
+    background: #fff;
+    font-weight: bold;
+    margin-right: 10px;
+    display: inline-block;
+    margin-bottom: 5px;
+    font-size: 12px;
+    max-width: 100px;
+}
+	.navbar-contact{
+		display:none;
+	}
+	.about-counter .col-md-2{
+		    margin: 20px;
+	}
+	.sum-count{
+		    text-align: center;
+	}
+	.count-title{
+		text-align: center;
+	}
+	.our-mission-wrap, .our-vision-wrap{
+		margin-bottom:20px;
+	}
+	.footer-wrap .left-text{
+		margin-bottom:15px;
+	}
+	.why-us-grid{
+		border-bottom: 1px solid #fff;
+	}
+	.why-us-grid-row:last-child .why-us-grid{
+		border-bottom: 0px;
+	}
+	.why-us-grid{
+		min-height:unset;
+	}
+	.latest-news-colms{
+		margin-bottom:20px;
+	}
+	.news-date-wrap {
+		margin-bottom:5px;
+	}
+	.our-products-wrap .nav-tabs .nav-item{
+		width:100%;
+	}
+	.our-products-wrap .nav-tabs .nav-item:before{
+		display:none;
+	}
+	.solutions-sec-wrap .ellipse-orange {
+    position: absolute;
+    top: -100px;
+    left: -120px;
+    width: 200px;
+}
+.solutions-sec-wrap .ellipse-orange {
+    position: absolute;
+    top: -110px;
+    left: -140px;
+    width: 200px;
+}
+.solutions-sec-wrap .ellipse-green {
+    position: absolute;
+    right: -100px;
+    width: 200px;
+    bottom: -100px;
+    top: unset;
+}
+/* Hero banner remains visible on mobile viewports for LCP and CTA access */
+}
+@media (min-width: 768px){
+.navbar-expand-md .navbar-nav {
+   border-top: 1px solid #333333;
+}
+.navbar-collapse {
+    padding: 30px 0px 0px;
+}
+/*.header-main-menu .nav-item .dropdown-item{
+    font-size: 12px;
+	    padding: 5px;
+}
+.header-main-menu .nav-item .dropdown-menu{
+	min-width:640px;
+}*/
+.mobile-home-banner{
+	display:none!important;
+}
+}

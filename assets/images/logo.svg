@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 80" width="340" height="80">
+  <defs>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#008752" />
+      <stop offset="100%" stop-color="#005a36" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+  </defs>
+  
+  <!-- CCTV Camera / Security Icon Symbol -->
+  <g transform="translate(10, 10)">
+    <!-- Hexagonal / Shield background -->
+    <rect x="2" y="2" width="56" height="56" rx="14" fill="url(#brandGrad)" />
+    
+    <!-- CCTV Camera Silhouette -->
+    <!-- Camera Body -->
+    <path d="M16 26 L36 21 L36 41 L16 36 Z" fill="#ffffff" />
+    <!-- Camera Lens Hood -->
+    <polygon points="36,25 45,19 45,43 36,37" fill="#ffffff" opacity="0.9" />
+    <circle cx="26" cy="31" r="5" fill="#008752" />
+    <circle cx="26" cy="31" r="2.5" fill="#f97316" />
+    <!-- Camera Base / Mount -->
+    <path d="M22 37 L22 47 L30 47 L30 37" fill="#ffffff" opacity="0.8" />
+    <line x1="16" y1="47" x2="36" y2="47" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" />
+    <!-- Recording Indicator Dot -->
+    <circle cx="41" cy="22" r="2" fill="#ef4444" />
+  </g>
+
+  <!-- Typography -->
+  <!-- Main Brand Name -->
+  <text x="78" y="34" font-family="'Montserrat', 'Segoe UI', Arial, sans-serif" font-weight="900" font-size="22" fill="#111827" letter-spacing="0.5">VIJAY<tspan fill="#008752">ELECTRONICS</tspan></text>
+  
+  <!-- Tagline / Location / Core offering -->
+  <text x="79" y="52" font-family="'Segoe UI', Arial, sans-serif" font-weight="700" font-size="10.5" fill="#008752" letter-spacing="1.2">UNNAO • CCTV CAMERA SERVICE &amp; SALE</text>
+  
+  <!-- Trust pill badge -->
+  <rect x="79" y="58" width="138" height="15" rx="3" fill="#f0fdf4" stroke="#86efac" stroke-width="1" />
+  <circle cx="86" cy="65.5" r="3" fill="#16a34a" />
+  <text x="93" y="69.5" font-family="'Segoe UI', Arial, sans-serif" font-weight="600" font-size="8.5" fill="#15803d">GENUINE SALES &amp; SERVICE</text>
+</svg>
