@@ -600,60 +600,45 @@ body {
   border-bottom-left-radius: 10px;
 }
 
-/* Floating Action Buttons */
+/* Single Unified Floating WhatsApp Button (Zero Duplicate / Mobile Safe) */
 .floating-action-container {
   position: fixed;
-  bottom: 25px;
-  right: 25px;
+  bottom: 22px;
+  right: 22px;
   z-index: 9999;
   display: flex;
   flex-direction: column;
-  gap: 12px;
   align-items: flex-end;
 }
 .floating-btn-wa {
-  width: 60px;
-  height: 60px;
-  background: var(--wa-green);
+  width: 56px;
+  height: 56px;
+  background: #15803d;
   border-radius: 50%;
-  box-shadow: 0 5px 20px rgba(21,128,61,0.5);
-  display: flex;
+  box-shadow: 0 6px 20px rgba(21, 128, 61, 0.45);
+  display: inline-flex;
   align-items: center;
   justify-content: center;
   color: #ffffff !important;
-  font-size: 32px;
   text-decoration: none !important;
-  transition: all 0.3s ease;
-  animation: pulse-wa 2s infinite;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+  border: 2px solid rgba(255, 255, 255, 0.85);
 }
-.floating-btn-wa:hover {
-  transform: scale(1.1);
+.floating-btn-wa:hover,
+.floating-btn-wa:focus-visible {
+  transform: scale(1.08);
+  background: #166534;
   color: #ffffff !important;
+  outline: 3px solid #fde047;
+  outline-offset: 2px;
 }
-@keyframes pulse-wa {
-  0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
-  70% { box-shadow: 0 0 0 16px rgba(37, 211, 102, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+.floating-btn-wa svg {
+  width: 28px;
+  height: 28px;
+  fill: currentColor;
 }
-
 .floating-btn-call {
-  display: none;
-  width: 50px;
-  height: 50px;
-  background: #008752;
-  border-radius: 50%;
-  box-shadow: 0 4px 15px rgba(0,135,82,0.4);
-  align-items: center;
-  justify-content: center;
-  color: #ffffff !important;
-  font-size: 22px;
-  text-decoration: none !important;
-  transition: all 0.3s ease;
-}
-@media (max-width: 768px) {
-  .floating-btn-call {
-    display: flex;
-  }
+  display: none !important;
 }
 
 /* Search Overlay */
@@ -1197,17 +1182,37 @@ a:hover {
   text-decoration: underline !important;
 }
 
-/* Mobile & Tablet Zero-Overlap Rule for Sticky CTAs */
+/* Mobile & Tablet Floating WhatsApp Zero-Overlap Layout */
 @media (max-width: 991.98px) {
   .flating-bar-got-query,
-  .floating-action-container,
   #back-to-top {
     display: none !important;
+  }
+  .pageFooter {
+    padding-bottom: 68px;
+  }
+  .floating-action-container {
+    bottom: 12px;
+    right: 12px;
+  }
+  .floating-btn-wa {
+    width: 46px;
+    height: 46px;
+  }
+  .floating-btn-wa svg {
+    width: 24px;
+    height: 24px;
   }
 }
 @media (max-width: 767.98px) {
   .home-banner .banner-text {
-    padding: 20px 14px 28px !important;
+    padding: 18px 14px 24px !important;
+  }
+  .home-banner .banner-text p,
+  .home-banner .banner-cta-group,
+  .subpage-hero p.lead,
+  .subpage-hero .d-flex {
+    padding-right: 54px;
   }
   .banner-cta-group {
     flex-direction: column;
@@ -1218,6 +1223,102 @@ a:hover {
     text-align: center;
     justify-content: center;
   }
+}
+
+/* Official Social Media Icon Links, About Strip & GBP Actions */
+.social-connect-bar {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  padding-top: 16px;
+  margin-top: 12px;
+  margin-bottom: 16px;
+}
+.social-links-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.social-icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #ffffff !important;
+  text-decoration: none !important;
+  transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+.social-icon-link svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+.social-icon-link:hover,
+.social-icon-link:focus-visible {
+  transform: translateY(-2px);
+  color: #ffffff !important;
+  outline: 2px solid #fde047;
+  outline-offset: 2px;
+}
+.social-icon-link.fb:hover { background: #1877f2; border-color: #1877f2; }
+.social-icon-link.ig:hover { background: #c13584; border-color: #c13584; }
+.social-icon-link.yt:hover { background: #dc2626; border-color: #dc2626; }
+.social-icon-link.li:hover { background: #0a66c2; border-color: #0a66c2; }
+.social-icon-link.pin:hover { background: #bd081c; border-color: #bd081c; }
+.social-icon-link.x:hover { background: #0f172a; border-color: #94a3b8; }
+.social-icon-link.wa:hover { background: #15803d; border-color: #22c55e; }
+.social-icon-link.gbp:hover { background: #1d4ed8; border-color: #60a5fa; }
+
+.about-social-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 18px 0 8px;
+}
+.social-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 700;
+  background: #f8fafc;
+  color: #0f172a !important;
+  border: 1px solid #cbd5e1;
+  text-decoration: none !important;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+.social-pill-btn svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+.social-pill-btn:hover,
+.social-pill-btn:focus-visible {
+  background: #ecfdf5;
+  border-color: #047857;
+  color: #065f46 !important;
+  transform: translateY(-1px);
+  outline: 2px solid #047857;
+  outline-offset: 2px;
+}
+.social-pill-btn.dark {
+  background: #0f172a;
+  color: #ffffff !important;
+  border-color: #334155;
+}
+.social-pill-btn.dark:hover,
+.social-pill-btn.dark:focus-visible {
+  background: #047857;
+  color: #ffffff !important;
+  border-color: #34d399;
 }
 
 /* Compact Header Fit at 992px-1366px */
@@ -1338,4 +1439,51 @@ a:hover {
 }
 .safety-callout strong {
   color: #92400e;
+}
+
+/* Keep Contact Section crisp at full opacity on anchor jumps */
+.set-in-touch-sec.fadeIn,
+.set-in-touch-sec .fadeIn {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+/* Position Back-to-Top neatly above the Floating WhatsApp button (zero overlap) */
+#back-to-top {
+  right: 30px !important;
+  bottom: 94px !important;
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 50% !important;
+  z-index: 9998 !important;
+}
+#back-to-top::after {
+  top: 14px !important;
+  left: 17px !important;
+}
+@media (max-width: 767px) {
+  #back-to-top {
+    right: 20px !important;
+    bottom: 72px !important;
+    width: 38px !important;
+    height: 38px !important;
+  }
+  #back-to-top::after {
+    top: 11px !important;
+    left: 14px !important;
+  }
+}
+@media (max-width: 575.98px) {
+  .social-links-row {
+    gap: 8px;
+  }
+  .social-icon-link {
+    width: 36px;
+    height: 36px;
+  }
+  .social-icon-link svg {
+    width: 17px;
+    height: 17px;
+  }
 }

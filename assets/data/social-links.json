@@ -1,0 +1,76 @@
+{
+  "business": {
+    "name": "Vijay Electronics Unnao",
+    "alternateName": "विजय इलेक्ट्रॉनिक्स उन्नाव",
+    "phoneDisplay": "+91 8090090051",
+    "phoneTel": "tel:+918090090051",
+    "whatsappBase": "https://wa.me/918090090051",
+    "email": "vijayelectronic689@gmail.com",
+    "address": "9 Purani Bazar, Unnao, Uttar Pradesh 209801, India",
+    "websiteUrl": "https://vijayelectronic.github.io/cctv-camera-sales-repair-unnao/",
+    "googleMapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Vijay+Electronics+Unnao+9+Purani+Bazar+Unnao+Uttar+Pradesh+209801",
+    "googleMapsDirectionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Vijay+Electronics+Unnao,+9+Purani+Bazar,+Unnao,+Uttar+Pradesh+209801",
+    "googleBusinessProfileShareUrl": "https://share.google/3CDw0aLvJdqJSAlMv"
+  },
+  "whatsappMessages": {
+    "cctv": "नमस्कार विजय इलेक्ट्रॉनिक्स उन्नाव, मुझे CCTV कैमरा, DVR, NVR, इंस्टॉलेशन और सर्विस के बारे में जानकारी चाहिए।",
+    "schoolBell": "नमस्कार विजय इलेक्ट्रॉनिक्स उन्नाव, मुझे ऑटोमैटिक स्कूल वॉइस बेल सिस्टम की कीमत, फीचर्स और डेमो की जानकारी चाहिए।",
+    "electronicsRepair": "नमस्कार विजय इलेक्ट्रॉनिक्स उन्नाव, मुझे इलेक्ट्रॉनिक्स रिपेयर सर्विस की जानकारी चाहिए।"
+  },
+  "sameAsVerified": [
+    "https://www.instagram.com/vijayelectronics1/",
+    "https://www.youtube.com/@vijayelectronics-v6e",
+    "https://www.pinterest.com/vijayelectronic689/"
+  ],
+  "socialProfiles": {
+    "instagram": {
+      "url": "https://www.instagram.com/vijayelectronics1/",
+      "handle": "@vijayelectronics1",
+      "status": "VERIFIED",
+      "inSameAs": true
+    },
+    "youtube": {
+      "url": "https://www.youtube.com/@vijayelectronics-v6e",
+      "handle": "@vijayelectronics-v6e",
+      "status": "VERIFIED",
+      "inSameAs": true
+    },
+    "pinterest": {
+      "url": "https://www.pinterest.com/vijayelectronic689/",
+      "handle": "vijayelectronic689",
+      "status": "VERIFIED",
+      "inSameAs": true
+    },
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=663037476888977",
+      "resolvedUrl": "https://www.facebook.com/people/Vijay-Chaurasiya/100094490872619/",
+      "pageId": "663037476888977",
+      "pageName": "Vijay Chaurasiya",
+      "category": "Electronics Store",
+      "status": "VERIFIED_PROFILE_CONNECTION_PERSONAL_URL",
+      "inSameAs": false
+    },
+    "linkedin": {
+      "url": "https://www.linkedin.com/in/vijay-electronics-3920512bb",
+      "type": "individual_profile",
+      "status": "UNVERIFIED_AUTHWALL",
+      "inSameAs": false
+    },
+    "x_twitter": {
+      "url": "https://x.com/unnao_vija41667",
+      "handle": "@unnao_vija41667",
+      "status": "UNVERIFIED_ANTIBOT",
+      "inSameAs": false
+    },
+    "whatsapp": {
+      "url": "https://wa.me/918090090051",
+      "status": "VERIFIED_BUSINESS_ACCOUNT",
+      "inSameAs": false
+    },
+    "googleBusinessProfile": {
+      "url": "https://share.google/3CDw0aLvJdqJSAlMv",
+      "status": "UNVERIFIED_CAPTCHA_WALL_KGMID_DETECTED",
+      "inSameAs": false
+    }
+  }
+}
