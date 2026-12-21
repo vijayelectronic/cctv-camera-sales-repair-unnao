@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://vijayelectronic.github.io/cctv-camera-sales-repair-unnao/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://vijayelectronic.github.io/cctv-camera-sales-repair-unnao/assets/images/og-cover.jpg</image:loc>
       <image:title>Vijay Electronics Unnao - CCTV Camera Sales, Installation and Repair</image:title>
@@ -87,6 +87,22 @@
     <image:image>
       <image:loc>https://vijayelectronic.github.io/cctv-camera-sales-repair-unnao/assets/images/together-bottom1.png</image:loc>
       <image:title>Vijay Electronics Unnao CCTV Installation and Service Team</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://vijayelectronic.github.io/cctv-camera-sales-repair-unnao/installation-packages-unnao.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://vijayelectronic.github.io/cctv-camera-sales-repair-unnao/assets/images/nvr-dvr.png</image:loc>
+      <image:title>Hybrid DVR and 4K NVR Systems for 2, 4 and 8 Camera Installations in Unnao</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://vijayelectronic.github.io/cctv-camera-sales-repair-unnao/cctv-repair-upgrade-unnao.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://vijayelectronic.github.io/cctv-camera-sales-repair-unnao/assets/images/camera-ptz.png</image:loc>
+      <image:title>CCTV Camera Repair and Bench Diagnostics at Vijay Electronics Unnao</image:title>
     </image:image>
   </url>
 </urlset>

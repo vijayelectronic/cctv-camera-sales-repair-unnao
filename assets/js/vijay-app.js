@@ -7,7 +7,7 @@ var productDatabase = {
         image: 'assets/images/thumbs/camera-bullet.webp',
         highlights: [
             '5 Megapixel Ultra High Definition Imaging (2560 x 1944)',
-            '24/7 Full Color Night Vision with Warm Light (up to 30 Meters)',
+            'Color Night Vision with Warm Light Illumination (up to 30 Meters)',
             'Rugged IP67 Weatherproof Metal Casing for Harsh Outdoor Weather',
             'Built-in High Fidelity Microphone for Audio Recording over Coaxial',
             'Digital Wide Dynamic Range (DWDR) & 3D Digital Noise Reduction'
@@ -70,7 +70,7 @@ var productDatabase = {
         image: 'assets/images/thumbs/camera-color.webp',
         highlights: [
             'True 4K 8MP Ultra High Resolution (3840 x 2160 pixels)',
-            'F1.0 Super Aperture Lens delivering Color Night Images 24 Hours',
+            'F1.0 Super Aperture Lens for Color Night Imaging in Low Light',
             'Built-in AI Deep Learning: Human & Vehicle Perimeter Classification',
             'Two-Way Audio with Integrated Microphone and High-Decibel Speaker',
             'H.265+ Smart Codec saving over 80% bandwidth and storage space'
@@ -92,7 +92,7 @@ var productDatabase = {
         highlights: [
             '5-in-1 Hybrid Compatibility: Supports HD-TVI, AHD, CVI, CVBS & IP',
             'Simultaneous 4K HDMI Output and 1080p VGA Output',
-            'Free Lifetime Mobile App for Android & iPhone Remote Viewing',
+            'Compatible Mobile App Support for Android & iPhone (verify exact recorder model)',
             'Supports up to 10TB Surveillance Grade SATA Hard Disk Drives',
             'Smart Motion Detection 2.0 with Human/Vehicle search playback'
         ],
@@ -157,7 +157,7 @@ var productDatabase = {
             'Full 360° Horizontal Pan & 90° Vertical Tilt controlled from Phone',
             'Two-Way Audio Talk: Speak and Listen in real-time from anywhere',
             'Smart Auto Motion Tracking: Follows moving intruder across room',
-            'Supports up to 256GB MicroSD Card Recording with Auto-Loop Overwrite'
+            'Supports up to 256GB MicroSD Card Local Storage (depends on bitrate & hours)'
         ],
         specs: {
             res: '3 Megapixel 2K Super HD Clarity',
@@ -278,13 +278,14 @@ function handleInquirySubmit(e) {
 
     $('#formSuccessMessage').fadeIn();
 
-    var fullMessage = "Hello Vijay Electronics Unnao,\n" +
+    var fullMessage = "नमस्ते Vijay Electronics Unnao,\n" +
         "*New Service / CCTV Inquiry:*\n" +
-        "• *Name:* " + name + "\n" +
-        "• *Phone:* " + phone + "\n" +
-        "• *Service Needed:* " + service + "\n" +
-        "• *Location:* " + location + "\n" +
-        "• *Details:* " + message;
+        "• *नाम (Name):* " + name + "\n" +
+        "• *मोबाइल (Phone):* " + phone + "\n" +
+        "• *काम (Service Needed):* " + service + "\n" +
+        "• *इलाका (Area):* " + location + "\n" +
+        "• *विवरण (Cameras / DVR-NVR Model):* " + message + "\n" +
+        "कृपया सामान और विजिट/फिटिंग का खर्च अलग बताएं।";
 
     var waLink = "https://wa.me/918090090051?text=" + encodeURIComponent(fullMessage);
     setTimeout(function () {
@@ -347,7 +348,7 @@ $(document).ready(function () {
         AOS.init({ duration: 800, once: true });
     }
 
-    if (!$('.home-banner').hasClass('slick-initialized')) {
+    if ($('.home-banner').length && !$('.home-banner').hasClass('slick-initialized')) {
         $('.home-banner').slick({
             dots: true,
             arrows: true,
@@ -363,7 +364,7 @@ $(document).ready(function () {
         });
     }
 
-    if (!$('.work-together-slider').hasClass('slick-initialized')) {
+    if ($('.work-together-slider').length && !$('.work-together-slider').hasClass('slick-initialized')) {
         $('.work-together-slider').slick({
             dots: true,
             arrows: true,
